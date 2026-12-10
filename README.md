@@ -23,11 +23,13 @@ npm run typecheck  # låter TypeScript leta fel i hela projektet
 
 1. Börja i `src/utils/format.ts` (steg 1). Läs kommentaren, gör uppgiften, kör `npm test`.
 2. Fortsätt i ordning: `Header.tsx` (2) → `Footer.tsx` (3) → `PrylKort.tsx` (4) → `Prylar.tsx` (5) → `App.tsx` (6).
+
 3. Varje fil har en UPPGIFT-kommentar överst. Ta bort `<div>… kommer här</div>` och bygg det som beskrivs.
 4. Målet: **alla tester gröna** och sidan ser ut som Prylbanken i webbläsaren.
 5. Bonus: `src/bonus/Trasig.tsx` har fem små fel. Hitta och rätta dem.
 
-Från start: 23 av 25 tester är röda. Två bonustester är redan gröna, för React tolererar `class` i webbläsaren. Men `npm run typecheck` visar att det ändå är fel.
+Från start: 23 av 25 tester är röda. Två bonustester är redan gröna,
+för React tolererar `class` i webbläsaren. Men `npm run typecheck` visar att det ändå är fel.
 
 ## Regler
 

@@ -4,6 +4,19 @@
 //   <main id="start"> med <Prylar /> inuti
 //   <Footer />
 // En komponent får bara returnera ETT rotelement. Använd ett fragment <> ... </> som rot.
+
+import Header from './components/Header.ts'
+import Prylar from './components/Prylar.ts'
+import Footer from './components/Footer.ts'
+
 export default function App() {
-  return <div>App kommer här</div>;
+    return (
+        <>
+            <Header />
+            <main id="start">
+                <Prylar />
+            </main>
+            <Footer />
+        </>
+    )
 }
