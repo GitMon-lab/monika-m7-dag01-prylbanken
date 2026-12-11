@@ -5,9 +5,9 @@
 //   <Footer />
 // En komponent får bara returnera ETT rotelement. Använd ett fragment <> ... </> som rot.
 
-import Header from './components/Header.ts'
-import Prylar from './components/Prylar.ts'
-import Footer from './components/Footer.ts'
+import Header from './components/Header.tsx'
+import Prylar from './components/Prylar.tsx'
+import Footer from './components/Footer.tsx'
 
 export default function App() {
     return (
